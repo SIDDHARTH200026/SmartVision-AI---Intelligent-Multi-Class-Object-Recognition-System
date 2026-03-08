@@ -1,0 +1,29 @@
+path: ../data
+train: images/train
+val: images/val
+names:
+  0: car
+  1: truck
+  2: bus
+  3: motorcycle
+  4: bicycle
+  5: airplane
+  6: person
+  7: traffic_light
+  8: stop_sign
+  9: bench
+  10: dog
+  11: cat
+  12: horse
+  13: bird
+  14: cow
+  15: elephant
+  16: bottle
+  17: cup
+  18: bowl
+  19: pizza
+  20: cake
+  21: chair
+  22: couch
+  23: bed
+  24: potted_plant
